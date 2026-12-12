@@ -1,0 +1,16 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Интерактивная демонстрация лендинга для сервиса онлайн-записи."><title>Интервал · Демо онлайн-записи</title><link rel="stylesheet" href="../assets/interval.css"><script defer src="../assets/interval.js"></script></head><body>
+<header><nav class="wrap"><a class="brand" href="./"><i aria-hidden="true"></i>Интервал</a><div><a href="#how">Как работает</a><a href="../">Портфолио</a></div></nav></header>
+<main><section class="hero wrap"><div class="lead"><p class="badge">Демо сервиса онлайн-записи</p><h1>Запись без<br>переписки<span>.</span></h1><p class="intro">Услуга, день и свободное время на одном экране. Попробуйте путь клиента от выбора до подтверждения.</p><a class="cta" href="#booking">Попробовать запись</a></div>
+<section class="booking" id="booking" aria-labelledby="book-title"><div class="book-head"><p class="tag">Интерактивное демо</p><h2 id="book-title">Выберите время</h2><p>Данные учебные. Запись никуда не отправляется.</p></div>
+<form id="book-form"><label for="service">Услуга</label><select id="service" name="service"><option value="intro">Знакомство · 30 мин</option><option value="session">Рабочая встреча · 60 мин</option></select>
+<fieldset id="dates"><legend>День</legend><div class="options dates">
+<label><input type="radio" name="day" value="mon" checked><span><b>Пн</b><small>7 июня</small></span></label>
+<label><input type="radio" name="day" value="tue"><span><b>Вт</b><small>8 июня</small></span></label>
+<label><input type="radio" name="day" value="wed"><span><b>Ср</b><small>9 июня</small></span></label>
+</div></fieldset>
+<fieldset><legend>Время</legend><div class="options times" id="times"></div><p id="slot-status" aria-live="polite"></p></fieldset>
+<button class="cta submit" type="submit" disabled>Подтвердить демо-запись</button></form>
+<div id="confirmation" hidden><div class="done-icon" aria-hidden="true">✓</div><h3 tabindex="-1">Демо-запись готова</h3><p id="details"></p><p>Это пример подтверждения. Реальной записи нет.</p><button class="cta submit" type="button" id="again">Выбрать другое время</button></div>
+<noscript>Для интерактивного демо нужно включить JavaScript.</noscript></section></section>
+<section class="bottom" id="how"><div class="wrap"><p class="tag">Путь клиента</p><h2>Как работает запись</h2><ol class="steps"><li><h3>Выбираете услугу</h3><p>Список свободных слотов учитывает длительность встречи.</p></li><li><h3>Находите время</h3><p>Если день занят, интерфейс предлагает выбрать другой.</p></li><li><h3>Сверяете детали</h3><p>Подтверждение показывает выбранную услугу, день и время.</p></li></ol><details><summary>Это настоящая запись?</summary><p>Нет, это демонстрация интерфейса. Здесь нет регистрации, отправки данных или бронирования времени.</p></details></div></section></main>
+<footer class="wrap"><span>Интервал</span><span>Демонстрационный проект</span></footer></body></html>
